@@ -229,7 +229,7 @@ const AudioClipper = () => {
     <div style={{ padding: '20px' }}>
       <h1>Audio Clipper with WaveSurfer</h1>
 
-      <div style={{ marginBottom: '20px', backgroundColor: '#f0f0f0', padding: '10px', borderRadius: '5px' }}>
+      <div style={{ marginBottom: '20px', backgroundColor: '#1a1a1a', padding: '10px', borderRadius: '5px' }}>
         <p><strong>Instructions:</strong></p>
         <ul>
           <li>Click "View Audio" to load audio</li>
