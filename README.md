@@ -2,7 +2,9 @@
 
 ## Overview
 
-This repository contains a sample Python function and React application designed to be used with AWS services to display retrieved audio files. The goal is to use this function (`displayAudio`) to invoke another Lambda function (ie: `getAudio`) that returns a URL to an audio file. This URL will then be loaded into the frontend to allow users to view the audio with WaveSurfer elements.
+This repository contains a sample Python function and React application designed to be used with AWS services to display retrieved audio files. 
+
+The goal is to use this function (`displayAudio`) to invoke another Lambda function (ie: `getAudio`) that returns a URL to an audio file. This URL will then be loaded into the frontend to allow users to view the audio with WaveSurfer elements.
 
 The current Lambda function covers the following API endpoint:
 - **GET /preview/{id}**: Invokes another Lambda function that returns a signed S3 URL, then loads the URL into an HTML file for audio preview access.
